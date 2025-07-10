@@ -22,6 +22,7 @@ set(TT_METAL_TESTS_SRCS
     test_dataflow_cb.cpp
     test_transpose_hc.cpp
     test_multiple_programs.cpp
+    test_profiler_overhead.cpp
     test_multi_core_kernel.cpp
     test_interleaved_layouts.cpp
     test_interleaved_l1_buffer.cpp
